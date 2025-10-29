@@ -18,3 +18,4 @@
 - Discord
 
 ## Documents
+- [아이디어 회의](url)
