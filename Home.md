@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/최준혁-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hellicopthecat)
 ### Tech Stack
 - Frontend : Ver 1 -> JSP / Ver 2 -> React
-- Backend : Java (Spring Boot)
+- Backend : Ver 1 -> Servlet / (Spring Boot)
 - DB : MySQL
 - Infra & Container : Docker
 ### Collaboration Tools
